@@ -1,0 +1,19 @@
+{
+  "name": "chaiaurdeploy",
+  "version": "1.0.0",
+  "description": "a project to deploy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "deploy",
+    "code"
+  ],
+  "author": "gauri kokate",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
